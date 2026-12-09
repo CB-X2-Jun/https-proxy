@@ -1,6 +1,11 @@
 {
   "proxy_list": [
     {
+      "host": "38.194.246.34:999",
+      "country": "MX",
+      "quality": 4
+    },
+    {
       "host": "195.158.8.123:3128",
       "country": "UZ",
       "quality": 4
@@ -8,6 +13,11 @@
     {
       "host": "102.164.252.150:8080",
       "country": "GQ",
+      "quality": 4
+    },
+    {
+      "host": "190.12.150.244:999",
+      "country": "EC",
       "quality": 4
     },
     {
@@ -46,23 +56,13 @@
       "quality": 4
     },
     {
-      "host": "202.21.115.178:8080",
-      "country": "MN",
+      "host": "122.2.48.121:8080",
+      "country": "PH",
       "quality": 4
     },
     {
-      "host": "203.81.75.202:8080",
-      "country": "MM",
-      "quality": 4
-    },
-    {
-      "host": "65.20.230.118:9090",
-      "country": "IQ",
-      "quality": 4
-    },
-    {
-      "host": "77.104.76.230:9001",
-      "country": "IR",
+      "host": "122.2.48.121:8080",
+      "country": "PH",
       "quality": 4
     },
     {
@@ -71,43 +71,13 @@
       "quality": 4
     },
     {
-      "host": "64.204.90.17:999",
+      "host": "190.0.246.210:4040",
       "country": "CO",
-      "quality": 4
-    },
-    {
-      "host": "192.92.193.18:999",
-      "country": "PR",
-      "quality": 4
-    },
-    {
-      "host": "80.78.128.94:8080",
-      "country": "ES",
       "quality": 4
     },
     {
       "host": "103.130.61.61:8081",
       "country": "ID",
-      "quality": 4
-    },
-    {
-      "host": "187.102.219.64:999",
-      "country": "AR",
-      "quality": 4
-    },
-    {
-      "host": "64.130.54.246:3128",
-      "country": "US",
-      "quality": 4
-    },
-    {
-      "host": "102.68.132.5:19000",
-      "country": "LY",
-      "quality": 4
-    },
-    {
-      "host": "34.87.80.221:30000",
-      "country": "SG",
       "quality": 4
     },
     {
@@ -121,13 +91,8 @@
       "quality": 4
     },
     {
-      "host": "149.18.81.114:7890",
-      "country": "NL",
-      "quality": 4
-    },
-    {
-      "host": "167.249.29.105:999",
-      "country": "CL",
+      "host": "147.236.181.86:50009",
+      "country": "IL",
       "quality": 4
     },
     {
@@ -137,11 +102,6 @@
     },
     {
       "host": "91.134.141.4:3128",
-      "country": "FR",
-      "quality": 4
-    },
-    {
-      "host": "37.187.109.70:10111",
       "country": "FR",
       "quality": 4
     }
