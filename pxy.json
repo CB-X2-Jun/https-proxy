@@ -11,8 +11,13 @@
       "quality": 4
     },
     {
-      "host": "102.164.252.150:8080",
-      "country": "GQ",
+      "host": "195.158.8.123:3128",
+      "country": "UZ",
+      "quality": 4
+    },
+    {
+      "host": "203.73.62.104:60808",
+      "country": "TW",
       "quality": 4
     },
     {
@@ -28,6 +33,16 @@
     {
       "host": "38.211.76.201:999",
       "country": "CO",
+      "quality": 4
+    },
+    {
+      "host": "157.20.244.117:8821",
+      "country": "ID",
+      "quality": 4
+    },
+    {
+      "host": "103.193.144.41:8080",
+      "country": "ID",
       "quality": 4
     },
     {
@@ -56,18 +71,13 @@
       "quality": 4
     },
     {
-      "host": "158.255.212.55:9090",
-      "country": "AT",
-      "quality": 4
-    },
-    {
       "host": "176.111.37.5:39811",
       "country": "DE",
       "quality": 4
     },
     {
-      "host": "20.33.10.132:80",
-      "country": "ZA",
+      "host": "45.4.192.225:8080",
+      "country": "BR",
       "quality": 4
     },
     {
@@ -81,28 +91,8 @@
       "quality": 4
     },
     {
-      "host": "101.96.98.153:8080",
-      "country": "VN",
-      "quality": 4
-    },
-    {
-      "host": "120.28.189.133:8100",
-      "country": "PH",
-      "quality": 4
-    },
-    {
-      "host": "200.69.102.129:8080",
-      "country": "CO",
-      "quality": 4
-    },
-    {
-      "host": "116.90.224.50:8080",
-      "country": "NP",
-      "quality": 4
-    },
-    {
-      "host": "210.176.114.190:8080",
-      "country": "HK",
+      "host": "203.81.75.202:8080",
+      "country": "MM",
       "quality": 4
     },
     {
@@ -121,8 +111,18 @@
       "quality": 4
     },
     {
-      "host": "102.213.179.66:8080",
-      "country": "KE",
+      "host": "185.196.182.22:8080",
+      "country": "AL",
+      "quality": 4
+    },
+    {
+      "host": "190.0.246.210:4040",
+      "country": "CO",
+      "quality": 4
+    },
+    {
+      "host": "80.78.128.94:8080",
+      "country": "ES",
       "quality": 4
     },
     {
@@ -141,13 +141,8 @@
       "quality": 4
     },
     {
-      "host": "36.253.25.11:8181",
-      "country": "NP",
-      "quality": 4
-    },
-    {
-      "host": "45.168.244.10:9090",
-      "country": "BR",
+      "host": "140.238.32.108:3128",
+      "country": "JP",
       "quality": 4
     },
     {
@@ -161,18 +156,13 @@
       "quality": 4
     },
     {
+      "host": "167.249.29.105:999",
+      "country": "CL",
+      "quality": 4
+    },
+    {
       "host": "200.59.191.27:999",
       "country": "VE",
-      "quality": 4
-    },
-    {
-      "host": "41.220.131.48:8040",
-      "country": "TZ",
-      "quality": 4
-    },
-    {
-      "host": "103.51.205.114:8082",
-      "country": "ID",
       "quality": 4
     }
   ]
